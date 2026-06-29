@@ -1,0 +1,24 @@
+package klu;
+import java.util.Scanner;
+public class ControlStatements8 {
+	
+
+
+	    public static void main(String[] args) {
+
+	        Scanner p = new Scanner(System.in);
+
+	        char ch = p.next().charAt(0);
+
+	        if (Character.isLowerCase(ch)) {
+	            System.out.println(Character.toUpperCase(ch));
+	        } else if (Character.isUpperCase(ch)) {
+	            System.out.println(Character.toLowerCase(ch));
+	        } else {
+	            System.out.println("Not an alphabet");
+	        }
+
+	        p.close();
+	    }
+	}
+
